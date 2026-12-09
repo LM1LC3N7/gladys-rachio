@@ -1,6 +1,6 @@
 {
   "name": "gladys-rachio",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "private": true,
   "description": "Gladys Assistant external integration for Rachio smart sprinkler controllers: zones, watering, rain delay, schedules, scene triggers and actions, dashboard widget. Unofficial, not affiliated with Rachio.",
   "type": "module",
