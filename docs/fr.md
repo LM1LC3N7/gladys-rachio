@@ -94,3 +94,5 @@ n'en reste aucun, elle attend la remise à zéro et l'indique dans le statut.
 La clé d'API est stockée chiffrée par Gladys et envoyée uniquement à
 `api.rach.io`. L'intégration n'envoie à Rachio que les commandes que vous
 donnez et l'adresse du relais Gladys Plus quand les webhooks sont actifs.
+
+Rachio et son logo sont des marques de Rachio, Inc. Cette intégration est non officielle, sans lien avec Rachio, Inc. ni approuvée par Rachio, Inc.

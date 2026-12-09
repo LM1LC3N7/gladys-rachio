@@ -4,7 +4,7 @@
 **Rachio smart sprinkler controllers**, through the
 [Rachio public API](https://rachio.readme.io/reference): zones, watering,
 rain delay, schedules, scene triggers and actions, a dashboard widget.
-**Unofficial, not affiliated with Rachio.**
+Rachio and its logo are trademarks of Rachio, Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by Rachio, Inc.
 
 User documentation: [docs/en.md](docs/en.md) · [docs/fr.md](docs/fr.md).
 

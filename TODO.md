@@ -66,3 +66,7 @@
   a scene action.
 - A per-zone default duration (device params) once Gladys lets the user edit
   them.
+
+## Decisions
+
+- Logo (2026-12-09): official, from the header of rachio.com (inline SVG 'Rachio Logo', colors as drawn); terms of use (rachio.com/terms-and-conditions) have no logo clause; owner Rachio, Inc. read in the terms. THIRD_PARTY_NOTICES.md created for the notice.

@@ -85,3 +85,5 @@ and says so in the status.
 The API key is stored encrypted by Gladys and only sent to `api.rach.io`. The
 integration sends Rachio nothing else than the commands you give and the
 Gladys Plus relay address when webhooks are on.
+
+Rachio and its logo are trademarks of Rachio, Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by Rachio, Inc.
