@@ -12,6 +12,7 @@ import {
   DEVICE_FEATURE_UNITS as U,
 } from '@gladysassistant/integration-sdk';
 import { MAX_RAIN_DELAY_HOURS } from './constants.js';
+import { dateFormatter } from './dateFormatter.js';
 
 export const DEVICE_TYPES = { CONTROLLER: 'controller', ZONE: 'zone' };
 
@@ -149,7 +150,7 @@ export function localTime(iso, timeZone) {
   }
   let parts;
   try {
-    parts = new Intl.DateTimeFormat('en-GB', {
+    parts = dateFormatter('en-GB', {
       timeZone: timeZone ?? undefined,
       year: 'numeric',
       month: '2-digit',

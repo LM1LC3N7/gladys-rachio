@@ -7,6 +7,7 @@ import { WIDGET_COLORS } from '@gladysassistant/integration-sdk';
 import { MAX_RAIN_DELAY_HOURS, WIDGET_ACTIONS } from './constants.js';
 import { BOUNDS } from './config.js';
 import { T } from './i18n.js';
+import { dateFormatter } from './dateFormatter.js';
 
 const pick = (text, language) => (typeof text === 'string' ? text : (text[language] ?? text.en));
 /** A runtime name as the multi-language label a form option needs. */
@@ -23,12 +24,12 @@ export function shortTime(iso, timeZone, language = 'en') {
     hourCycle: 'h23',
   };
   try {
-    return new Intl.DateTimeFormat(language === 'fr' ? 'fr-FR' : 'en-GB', {
+    return dateFormatter(language === 'fr' ? 'fr-FR' : 'en-GB', {
       ...options,
       timeZone: timeZone ?? undefined,
     }).format(date);
   } catch {
-    return new Intl.DateTimeFormat('en-GB', options).format(date);
+    return dateFormatter('en-GB', options).format(date);
   }
 }
 
